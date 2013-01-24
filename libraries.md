@@ -1,5 +1,6 @@
 <a name="dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
+* [Prismatic/dommy](https://github.com/Prismatic/dommy) - Dommy is no-nonsene ClojureScript templating and (soon) dom manipulation.
 * [ckirkendall/enfocus](https://github.com/ckirkendall/enfocus) — DOM manipulation and templating library for ClojureScript inspired by Enlive. 
 * [levand/domina](https://github.com/levand/domina) - A DOM manipulation library for ClojureScript
 * [Frozenlock/siren](https://github.com/Frozenlock/siren) - A clojurescript library for easy growl-like notifications.
