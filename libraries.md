@@ -43,6 +43,10 @@
 * [Frozenlock/zyzanie](https://github.com/Frozenlock/zyzanie) - Emacs-like keybinding for your browser.
 * [superbobry/lolg](https://github.com/superbobry/lolg) - Nice and easy logging for ClojureScript.
 
+<a name="routing"></a>
+## [Routing](#routing)
+* [gf3/secretary](https://github.com/gf3/secretary) - A client-side router for ClojureScript.
+
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
 * [ibdknox/fetch](https://github.com/ibdknox/fetch) - A ClojureScript library for Client/Server interaction.
