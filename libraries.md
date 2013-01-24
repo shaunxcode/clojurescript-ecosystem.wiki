@@ -21,3 +21,4 @@
 <a name="miscellaneous"></a>
 ## [Miscellaneous](#miscellaneous)
 * [Frozenlock/siren](https://github.com/Frozenlock/siren) - A clojurescript library for easy growl-like notifications.
+* [Frozenlock/zyzanie](https://github.com/Frozenlock/zyzanie) - Emacs-like keybinding for your browser.
