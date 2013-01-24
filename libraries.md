@@ -1,3 +1,7 @@
+<a name="canvas"></a>
+## [Canvas](#canvas)
+* [ibdknox/monet](https://github.com/ibdknox/monet) - A visual library for ClojureScript to make it easier (and performant) to work with canvas/visuals.
+
 <a name="dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
 * [ibdknox/crate](https://github.com/ibdknox/crate) - A ClojureScript implementation of Hiccup.
