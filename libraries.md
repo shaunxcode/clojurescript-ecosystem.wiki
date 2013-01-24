@@ -22,11 +22,12 @@
 
 <a name="flow-control"></a>
 ## [Flow Control](#flow-control)
-* [https://github.com/rosado/arrowlets-cljs](https://github.com/rosado/arrowlets-cljs) - Arrowlets is a ClojureScript library using concept of arrows, attempting to make composing event-handlers easier. 
+* [rosado/arrowlets-cljs](https://github.com/rosado/arrowlets-cljs) - Arrowlets is a ClojureScript library using concept of arrows, attempting to make composing event-handlers easier. 
+* [cmeiklejohn/shafty](https://github.com/cmeiklejohn/shafty) - ClojureScript functional reactive programming library.
 
 <a name="game"></a>
 ## [Game](#game)
-* [https://github.com/ibdknox/gambit](https://github.com/ibdknox/gambit) - An entity-component-system framework for building games in ClojureScript.
+* [ibdknox/gambit](https://github.com/ibdknox/gambit) - An entity-component-system framework for building games in ClojureScript.
 
 <a name="js-library-wrappers"></a>
 ## [JS Library Wrappers](#js-library-wrappers)
