@@ -14,6 +14,7 @@
 * [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojurescript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
 * [ibdknox/jayq](https://github.com/ibdknox/jayq) - A ClojureScript wrapper for jQuery.
 * [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - D3 wrapper.
+* [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - Clojurescript interface to [chosen](http://harvesthq.github.com/chosen/). 
 
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
