@@ -54,6 +54,7 @@
 * [superbobry/lolg](https://github.com/superbobry/lolg) - Nice and easy logging for ClojureScript.
 * [AndreasKostler/dyscord](https://github.com/AndreasKostler/dyscord) - A ClojureScript library to bring emacs-like key sequences to web-apps.
 * [jhickner/cljs-multitouch](https://github.com/jhickner/cljs-multitouch) - Multitouch monitor/overlay support in your browser! In ClojureScript.
+* [gf3/clavatar-js](https://github.com/gf3/clavatar-js) - A ClojureScript port of Rayne's clavatar. This is a library to generate Gravatar URLs from email addresses.
 
 <a name="routing"></a>
 ## [Routing](#routing)
