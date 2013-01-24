@@ -9,12 +9,16 @@
 * [ckirkendall/enfocus](https://github.com/ckirkendall/enfocus) — DOM manipulation and templating library for ClojureScript inspired by Enlive. 
 * [levand/domina](https://github.com/levand/domina) - A DOM manipulation library for ClojureScript
 
+<a name="game"></a>
+## [Game](#game)
+* [https://github.com/ibdknox/gambit](https://github.com/ibdknox/gambit) - An entity-component-system framework for building games in ClojureScript.
+
 <a name="js-library-wrappers"></a>
 ## [JS Library Wrappers](#js-library-wrappers)
-* [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojurescript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
+* [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojureScript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
 * [ibdknox/jayq](https://github.com/ibdknox/jayq) - A ClojureScript wrapper for jQuery.
-* [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - D3 wrapper.
-* [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - Clojurescript interface to [chosen](http://harvesthq.github.com/chosen/). 
+* [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - ClojureScript wrapper for D3.
+* [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - ClojureScript interface to [chosen](http://harvesthq.github.com/chosen/). 
 
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
@@ -32,4 +36,4 @@
 
 <a name="ui-elements"></a>
 ## [UI Elements](#ui-elements)
-* [Frozenlock/siren](https://github.com/Frozenlock/siren) - A clojurescript library for easy growl-like notifications.
+* [Frozenlock/siren](https://github.com/Frozenlock/siren) - A ClojureScript library for easy growl-like notifications.
