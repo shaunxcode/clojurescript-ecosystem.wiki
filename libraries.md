@@ -16,6 +16,7 @@
 * [teropa/hiccups](https://github.com/teropa/hiccups) - A ClojureScript port of Hiccup - a fast library for rendering HTML in ClojureScript.
 * [davesann/closeout](https://github.com/davesann/closeout) - Clojurescript UI templating and binding.
 * [Flamefork/widje](https://github.com/Flamefork/widje) - Widje is html templating library for ClojureScript.
+* [jedahu/domicile](https://github.com/jedahu/domicile) - A clojurescript DOM library.
 
 <a name="flow-control"></a>
 ## [Flow Control](#flow-control)
