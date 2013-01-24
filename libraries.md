@@ -32,6 +32,10 @@
 * [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - ClojureScript wrapper for D3.
 * [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - ClojureScript interface to [chosen](http://harvesthq.github.com/chosen/). 
 
+<a name="mvc"></a>
+## [MVC](#mvc)
+* [hozumi/ducttape.cljs](https://github.com/hozumi/ducttape.cljs) - A ClojureScript micro MVC framework.
+
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
 * [ibdknox/fetch](https://github.com/ibdknox/fetch) - A ClojureScript library for Client/Server interaction.
