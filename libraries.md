@@ -33,7 +33,6 @@
 ## [Object Systems](#object-systems)
 * [bodil/pylon](https://github.com/bodil/pylon) - A Javascript class system in 100% ClojureScript.
 
-
 <a name="js-library-wrappers"></a>
 ## [JS Library Wrappers](#js-library-wrappers)
 * [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojureScript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
@@ -57,6 +56,7 @@
 <a name="routing"></a>
 ## [Routing](#routing)
 * [gf3/secretary](https://github.com/gf3/secretary) - A client-side router for ClojureScript.
+* [r0man/routes-clj](https://github.com/r0man/routes-clj) - A Clojure & ClojureScript library to build url and path fns.
 
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
