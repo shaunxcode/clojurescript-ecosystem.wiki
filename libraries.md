@@ -37,6 +37,12 @@
 ## [MVC](#mvc)
 * [hozumi/ducttape.cljs](https://github.com/hozumi/ducttape.cljs) - A ClojureScript micro MVC framework.
 
+<a name="miscellaneous"></a>
+## [Miscellaneous](#miscellaneous)
+* [lynaghk/c2](https://github.com/lynaghk/c2) - Declarative data visualization in Clojure(Script).
+* [Frozenlock/zyzanie](https://github.com/Frozenlock/zyzanie) - Emacs-like keybinding for your browser.
+* [superbobry/lolg](https://github.com/superbobry/lolg) - Nice and easy logging for ClojureScript.
+
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
 * [ibdknox/fetch](https://github.com/ibdknox/fetch) - A ClojureScript library for Client/Server interaction.
@@ -46,11 +52,6 @@
 * [ibdknox/waltz](https://github.com/ibdknox/waltz) -  Manage state in client-side applications using non-deterministic finite state machines.
 * [lynaghk/reflex](https://github.com/lynaghk/reflex) - A ClojureScript library for automatic state propagation.
 * [elnopintan/actjs](https://github.com/elnopintan/actjs) - Actors for ClojureScript.
-
-<a name="miscellaneous"></a>
-## [Miscellaneous](#miscellaneous)
-* [lynaghk/c2](https://github.com/lynaghk/c2) - Declarative data visualization in Clojure(Script).
-* [Frozenlock/zyzanie](https://github.com/Frozenlock/zyzanie) - Emacs-like keybinding for your browser.
 
 <a name="svg"></a>
 ## [SVG](#svg)
