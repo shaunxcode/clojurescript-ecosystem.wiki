@@ -33,6 +33,7 @@
 ## [JS Library Wrappers](#js-library-wrappers)
 * [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojureScript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
 * [ibdknox/jayq](https://github.com/ibdknox/jayq) - A ClojureScript wrapper for jQuery.
+* [rodnaph/jayqui](https://github.com/rodnaph/jayqui) - Simple jQuery UI wrapper for ClojureScript.
 * [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - ClojureScript wrapper for D3.
 * [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - ClojureScript interface to [chosen](http://harvesthq.github.com/chosen/). 
 * [pandeiro/ghost](https://github.com/pandeiro/ghost) - A ClojureScript wrapper for CasperJS.
