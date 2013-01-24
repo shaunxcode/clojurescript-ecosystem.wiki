@@ -53,6 +53,7 @@
 * [Frozenlock/zyzanie](https://github.com/Frozenlock/zyzanie) - Emacs-like keybinding for your browser.
 * [superbobry/lolg](https://github.com/superbobry/lolg) - Nice and easy logging for ClojureScript.
 * [AndreasKostler/dyscord](https://github.com/AndreasKostler/dyscord) - A ClojureScript library to bring emacs-like key sequences to web-apps.
+* [jhickner/cljs-multitouch](https://github.com/jhickner/cljs-multitouch) - Multitouch monitor/overlay support in your browser! In ClojureScript.
 
 <a name="routing"></a>
 ## [Routing](#routing)
