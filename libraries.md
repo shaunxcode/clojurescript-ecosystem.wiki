@@ -54,7 +54,6 @@
 * [superbobry/lolg](https://github.com/superbobry/lolg) - Nice and easy logging for ClojureScript.
 * [AndreasKostler/dyscord](https://github.com/AndreasKostler/dyscord) - A ClojureScript library to bring emacs-like key sequences to web-apps.
 
-
 <a name="routing"></a>
 ## [Routing](#routing)
 * [gf3/secretary](https://github.com/gf3/secretary) - A client-side router for ClojureScript.
@@ -72,6 +71,10 @@
 <a name="svg"></a>
 ## [SVG](#svg)
 * [liebke/apogee](https://github.com/liebke/apogee) - A ClojureScript SVG and charting library.
+
+<a name="testing"></a>
+## [Testing](#testing)
+* [contentjon/cljasmine](https://github.com/contentjon/cljasmine) - A ClojureScript BDD test suite, based on Jasmine.
 
 <a name="ui-elements"></a>
 ## [UI Elements](#ui-elements)
