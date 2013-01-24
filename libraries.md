@@ -36,6 +36,10 @@
 * [lynaghk/c2](https://github.com/lynaghk/c2) - Declarative data visualization in Clojure(Script).
 * [Frozenlock/zyzanie](https://github.com/Frozenlock/zyzanie) - Emacs-like keybinding for your browser.
 
+<a name="svg"></a>
+## [SVG](#svg)
+* [liebke/apogee](https://github.com/liebke/apogee) - A ClojureScript SVG and charting library.
+
 <a name="ui-elements"></a>
 ## [UI Elements](#ui-elements)
 * [Frozenlock/siren](https://github.com/Frozenlock/siren) - A ClojureScript library for easy growl-like notifications.
