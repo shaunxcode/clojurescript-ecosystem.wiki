@@ -14,6 +14,7 @@
 * [levand/domina](https://github.com/levand/domina) - A DOM manipulation library for ClojureScript
 * [fluentsoftware/cljs-binding](https://github.com/fluentsoftware/cljs-binding) - cljs-binding makes it easy to bind html elements to ClojureScript functions. 
 * [teropa/hiccups](https://github.com/teropa/hiccups) - A ClojureScript port of Hiccup - a fast library for rendering HTML in ClojureScript.
+* [davesann/closeout](https://github.com/davesann/closeout) - Clojurescript UI templating and binding.
 
 <a name="game"></a>
 ## [Game](#game)
