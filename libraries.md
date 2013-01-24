@@ -4,13 +4,20 @@
 * [Prismatic/dommy](https://github.com/Prismatic/dommy) - Dommy is no-nonsene ClojureScript templating and (soon) dom manipulation.
 * [ckirkendall/enfocus](https://github.com/ckirkendall/enfocus) — DOM manipulation and templating library for ClojureScript inspired by Enlive. 
 * [levand/domina](https://github.com/levand/domina) - A DOM manipulation library for ClojureScript
-* [Frozenlock/siren](https://github.com/Frozenlock/siren) - A clojurescript library for easy growl-like notifications.
 
 <a name="js-library-wrappers"></a>
 ## [JS Library Wrappers](#js-library-wrappers)
 * [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojurescript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
 * [ibdknox/jayq](https://github.com/ibdknox/jayq) - A ClojureScript wrapper for jQuery.
 
+<a name="server-client"></a>
+## [Server/client communication](#server-client)
+* [ibdknox/fetch](https://github.com/ibdknox/fetch) - A ClojureScript library for Client/Server interaction.
+
 <a name="state-management"></a>
 ## [State Management](#state-management)
 * [ibdknox/waltz](https://github.com/ibdknox/waltz) -  Manage state in client-side applications using non-deterministic finite state machines.
+
+<a name="miscellaneous"></a>
+## [Miscellaneous](#miscellaneous)
+* [Frozenlock/siren](https://github.com/Frozenlock/siren) - A clojurescript library for easy growl-like notifications.
