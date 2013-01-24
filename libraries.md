@@ -42,9 +42,10 @@
 * [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - ClojureScript interface to [chosen](http://harvesthq.github.com/chosen/). 
 * [pandeiro/ghost](https://github.com/pandeiro/ghost) - A ClojureScript wrapper for CasperJS.
 
-<a name="mvc"></a>
-## [MVC](#mvc)
+<a name="mv-star"></a>
+## [MV*](#mv-star)
 * [hozumi/ducttape.cljs](https://github.com/hozumi/ducttape.cljs) - A ClojureScript micro MVC framework.
+* [dbelikov/Mini-MVP](https://github.com/dbelikov/Mini-MVP) - ClojureScript Mini Model View Presenter framework.
 
 <a name="miscellaneous"></a>
 ## [Miscellaneous](#miscellaneous)
