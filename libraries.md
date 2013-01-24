@@ -65,3 +65,4 @@
 <a name="ui-elements"></a>
 ## [UI Elements](#ui-elements)
 * [Frozenlock/siren](https://github.com/Frozenlock/siren) - A ClojureScript library for easy growl-like notifications.
+* [jedahu/goo](https://github.com/jedahu/goo) - HTML widgets in ClojureScript.
