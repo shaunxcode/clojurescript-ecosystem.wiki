@@ -29,6 +29,11 @@
 ## [Game](#game)
 * [ibdknox/gambit](https://github.com/ibdknox/gambit) - An entity-component-system framework for building games in ClojureScript.
 
+<a name="object-systems"></a>
+## [Object Systems](#object-systems)
+* [bodil/pylon](https://github.com/bodil/pylon) - A Javascript class system in 100% ClojureScript.
+
+
 <a name="js-library-wrappers"></a>
 ## [JS Library Wrappers](#js-library-wrappers)
 * [Frozenlock/envision-cljs](https://github.com/Frozenlock/envision-cljs) - A clojureScript wrapper for the [Envision.js](https://github.com/HumbleSoftware/envisionjs) library.
