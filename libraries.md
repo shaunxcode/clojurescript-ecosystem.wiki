@@ -55,6 +55,7 @@
 * [AndreasKostler/dyscord](https://github.com/AndreasKostler/dyscord) - A ClojureScript library to bring emacs-like key sequences to web-apps.
 * [jhickner/cljs-multitouch](https://github.com/jhickner/cljs-multitouch) - Multitouch monitor/overlay support in your browser! In ClojureScript.
 * [gf3/clavatar-js](https://github.com/gf3/clavatar-js) - A ClojureScript port of Rayne's clavatar. This is a library to generate Gravatar URLs from email addresses.
+* [r0man/inflections-clj](https://github.com/r0man/inflections-clj) - Rails-like inflection library for Clojure and ClojureScript.
 
 <a name="routing"></a>
 ## [Routing](#routing)
