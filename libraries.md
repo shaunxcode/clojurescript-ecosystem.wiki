@@ -34,6 +34,7 @@
 * [ibdknox/jayq](https://github.com/ibdknox/jayq) - A ClojureScript wrapper for jQuery.
 * [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - ClojureScript wrapper for D3.
 * [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - ClojureScript interface to [chosen](http://harvesthq.github.com/chosen/). 
+* [pandeiro/ghost](https://github.com/pandeiro/ghost) - A ClojureScript wrapper for CasperJS.
 
 <a name="mvc"></a>
 ## [MVC](#mvc)
