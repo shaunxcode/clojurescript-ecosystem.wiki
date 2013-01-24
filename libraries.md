@@ -16,6 +16,10 @@
 * [teropa/hiccups](https://github.com/teropa/hiccups) - A ClojureScript port of Hiccup - a fast library for rendering HTML in ClojureScript.
 * [davesann/closeout](https://github.com/davesann/closeout) - Clojurescript UI templating and binding.
 
+<a name="flow-control"></a>
+## [Flow Control](#flow-control)
+* [https://github.com/rosado/arrowlets-cljs](https://github.com/rosado/arrowlets-cljs) - Arrowlets is a ClojureScript library using concept of arrows, attempting to make composing event-handlers easier. 
+
 <a name="game"></a>
 ## [Game](#game)
 * [https://github.com/ibdknox/gambit](https://github.com/ibdknox/gambit) - An entity-component-system framework for building games in ClojureScript.
