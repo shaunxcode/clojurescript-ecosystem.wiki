@@ -22,6 +22,7 @@
 <a name="state-management"></a>
 ## [State Management](#state-management)
 * [ibdknox/waltz](https://github.com/ibdknox/waltz) -  Manage state in client-side applications using non-deterministic finite state machines.
+* [lynaghk/reflex](https://github.com/lynaghk/reflex) - A ClojureScript library for automatic state propagation.
 
 <a name="miscellaneous"></a>
 ## [Miscellaneous](#miscellaneous)
