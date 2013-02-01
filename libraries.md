@@ -61,6 +61,7 @@
 ## [Routing](#routing)
 * [gf3/secretary](https://github.com/gf3/secretary) - A client-side router for ClojureScript.
 * [r0man/routes-clj](https://github.com/r0man/routes-clj) - A Clojure & ClojureScript library to build url and path fns.
+* [Frozenlock/query](https://github.com/Frozenlock/query) - Helper functions to manipulate the URL query as a Clojure map.
 
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
