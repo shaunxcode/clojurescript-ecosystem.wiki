@@ -25,6 +25,10 @@
 * [rosado/arrowlets-cljs](https://github.com/rosado/arrowlets-cljs) - Arrowlets is a ClojureScript library using concept of arrows, attempting to make composing event-handlers easier. 
 * [cmeiklejohn/shafty](https://github.com/cmeiklejohn/shafty) - ClojureScript functional reactive programming library.
 
+<a name="frameworks"></a>
+## [Frameworks](#frameworks)
+* [pedestal/pedestal](https://github.com/pedestal/pedestal) - full stack clojure/clojurescript framework. 
+
 <a name="game"></a>
 ## [Game](#game)
 * [ibdknox/gambit](https://github.com/ibdknox/gambit) - An entity-component-system framework for building games in ClojureScript.
