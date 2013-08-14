@@ -89,3 +89,7 @@
 ## [UI Elements](#ui-elements)
 * [Frozenlock/siren](https://github.com/Frozenlock/siren) - A ClojureScript library for easy growl-like notifications.
 * [jedahu/goo](https://github.com/jedahu/goo) - HTML widgets in ClojureScript.
+
+<a name="utility"></a>
+## [Utility](#utility)
+* [stuartsierra/cljs-formatter](https://github.com/stuartsierra/cljs-formatter) - pretty printing utilizing dom. 
