@@ -24,6 +24,7 @@
 ## [Flow Control](#flow-control)
 * [rosado/arrowlets-cljs](https://github.com/rosado/arrowlets-cljs) - Arrowlets is a ClojureScript library using concept of arrows, attempting to make composing event-handlers easier. 
 * [cmeiklejohn/shafty](https://github.com/cmeiklejohn/shafty) - ClojureScript functional reactive programming library.
+* [tailrecursion/javelin](https://github.com/tailrecursion/javelin) - Spreadsheet-like Functional Reactive Programming (FRP) in ClojureScript
 
 <a name="frameworks"></a>
 ## [Frameworks](#frameworks)
@@ -76,7 +77,6 @@
 * [ibdknox/waltz](https://github.com/ibdknox/waltz) -  Manage state in client-side applications using non-deterministic finite state machines.
 * [lynaghk/reflex](https://github.com/lynaghk/reflex) - A ClojureScript library for automatic state propagation.
 * [elnopintan/actjs](https://github.com/elnopintan/actjs) - Actors for ClojureScript.
-* [tailrecursion/javelin](https://github.com/tailrecursion/javelin) - Spreadsheet-like Functional Reactive Programming (FRP) in ClojureScript
 
 <a name="svg"></a>
 ## [SVG](#svg)
