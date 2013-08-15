@@ -76,6 +76,7 @@
 * [ibdknox/waltz](https://github.com/ibdknox/waltz) -  Manage state in client-side applications using non-deterministic finite state machines.
 * [lynaghk/reflex](https://github.com/lynaghk/reflex) - A ClojureScript library for automatic state propagation.
 * [elnopintan/actjs](https://github.com/elnopintan/actjs) - Actors for ClojureScript.
+* [tailrecursion/javelin](https://github.com/tailrecursion/javelin) - Spreadsheet-like Functional Reactive Programming (FRP) in ClojureScript
 
 <a name="svg"></a>
 ## [SVG](#svg)
