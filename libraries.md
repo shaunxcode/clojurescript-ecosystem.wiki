@@ -46,6 +46,7 @@
 * [lynaghk/cljs-d3](https://github.com/lynaghk/cljs-d3) - ClojureScript wrapper for D3.
 * [lynaghk/cljs-chosen](https://github.com/lynaghk/cljs-chosen) - ClojureScript interface to [chosen](http://harvesthq.github.com/chosen/). 
 * [pandeiro/ghost](https://github.com/pandeiro/ghost) - A ClojureScript wrapper for CasperJS.
+* [Ewen0/flapjax-cljs](https://github.com/Ewen0/flapjax-cljs) - A library to improve the experience of using flapjax from clojurescript.
 
 <a name="mv-star"></a>
 ## [MV*](#mv-star)
