@@ -72,6 +72,7 @@
 <a name="server-client"></a>
 ## [Server/client communication](#server-client)
 * [ibdknox/fetch](https://github.com/ibdknox/fetch) - A ClojureScript library for Client/Server interaction.
+* [yogthos/cljs-ajax](https://github.com/yogthos/cljs-ajax) - simple ajax client.
 
 <a name="state-management"></a>
 ## [State Management](#state-management)
