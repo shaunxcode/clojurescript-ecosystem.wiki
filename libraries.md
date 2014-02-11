@@ -1,6 +1,6 @@
 <a name="canvas"></a>
 ## [Canvas](#canvas)
-* [ibdknox/monet](https://github.com/ibdknox/monet) - A visual library for ClojureScript to make it easier (and performant) to work with canvas/visuals.
+* [rm-hull/monet](https://github.com/rm-hull/monet) - A visual library for ClojureScript to make it easier (and performant) to work with canvas/visuals.
 * [tuxella/raytracer](https://github.com/tuxella/raytracer) - A tiny ClojureScript raytracer.
 
 <a name="database"></a>
