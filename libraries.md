@@ -5,8 +5,8 @@
 
 <a name="database"></a>
 ## [Database](#database)
-* [pandeiro/jaki](https://github.com/pandeiro/jaki) - A simple ClojureScript CouchDB client.
 * [tonsky/datascript](https://github.com/tonsky/datascript) - Immutable database and Datalog query engine in ClojureScript
+* [pandeiro/jaki](https://github.com/pandeiro/jaki) - A simple ClojureScript CouchDB client.
 
 <a name="dom-interaction"></a>
 ## [DOM Interaction](#dom-interaction)
